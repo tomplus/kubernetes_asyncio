@@ -1,0 +1,13 @@
+# V1beta1DisruptionMode
+
+DisruptionMode defines how individual entities within a group can be disrupted. Exactly one mode can be set.
+
+## Properties
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**all** | **object** | all specifies that all children can only be disrupted together. | [optional] 
+**single** | **object** | single specifies that children can be disrupted independently from each other. | [optional] 
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+

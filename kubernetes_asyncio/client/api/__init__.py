@@ -26,7 +26,6 @@ from kubernetes_asyncio.client.api.batch_api import BatchApi
 from kubernetes_asyncio.client.api.batch_v1_api import BatchV1Api
 from kubernetes_asyncio.client.api.certificates_api import CertificatesApi
 from kubernetes_asyncio.client.api.certificates_v1_api import CertificatesV1Api
-from kubernetes_asyncio.client.api.certificates_v1alpha1_api import CertificatesV1alpha1Api
 from kubernetes_asyncio.client.api.certificates_v1beta1_api import CertificatesV1beta1Api
 from kubernetes_asyncio.client.api.coordination_api import CoordinationApi
 from kubernetes_asyncio.client.api.coordination_v1_api import CoordinationV1Api
@@ -43,10 +42,11 @@ from kubernetes_asyncio.client.api.flowcontrol_apiserver_api import FlowcontrolA
 from kubernetes_asyncio.client.api.flowcontrol_apiserver_v1_api import FlowcontrolApiserverV1Api
 from kubernetes_asyncio.client.api.internal_apiserver_api import InternalApiserverApi
 from kubernetes_asyncio.client.api.internal_apiserver_v1alpha1_api import InternalApiserverV1alpha1Api
+from kubernetes_asyncio.client.api.lifecycle_api import LifecycleApi
+from kubernetes_asyncio.client.api.lifecycle_v1alpha1_api import LifecycleV1alpha1Api
 from kubernetes_asyncio.client.api.logs_api import LogsApi
 from kubernetes_asyncio.client.api.networking_api import NetworkingApi
 from kubernetes_asyncio.client.api.networking_v1_api import NetworkingV1Api
-from kubernetes_asyncio.client.api.networking_v1beta1_api import NetworkingV1beta1Api
 from kubernetes_asyncio.client.api.node_api import NodeApi
 from kubernetes_asyncio.client.api.node_v1_api import NodeV1Api
 from kubernetes_asyncio.client.api.openid_api import OpenidApi
@@ -61,11 +61,12 @@ from kubernetes_asyncio.client.api.resource_v1beta1_api import ResourceV1beta1Ap
 from kubernetes_asyncio.client.api.resource_v1beta2_api import ResourceV1beta2Api
 from kubernetes_asyncio.client.api.scheduling_api import SchedulingApi
 from kubernetes_asyncio.client.api.scheduling_v1_api import SchedulingV1Api
-from kubernetes_asyncio.client.api.scheduling_v1alpha2_api import SchedulingV1alpha2Api
+from kubernetes_asyncio.client.api.scheduling_v1alpha3_api import SchedulingV1alpha3Api
+from kubernetes_asyncio.client.api.scheduling_v1beta1_api import SchedulingV1beta1Api
 from kubernetes_asyncio.client.api.storage_api import StorageApi
 from kubernetes_asyncio.client.api.storage_v1_api import StorageV1Api
-from kubernetes_asyncio.client.api.storage_v1beta1_api import StorageV1beta1Api
 from kubernetes_asyncio.client.api.storagemigration_api import StoragemigrationApi
+from kubernetes_asyncio.client.api.storagemigration_v1_api import StoragemigrationV1Api
 from kubernetes_asyncio.client.api.storagemigration_v1beta1_api import StoragemigrationV1beta1Api
 from kubernetes_asyncio.client.api.version_api import VersionApi
 
@@ -93,7 +94,6 @@ __all__ = [
     "BatchV1Api",
     "CertificatesApi",
     "CertificatesV1Api",
-    "CertificatesV1alpha1Api",
     "CertificatesV1beta1Api",
     "CoordinationApi",
     "CoordinationV1Api",
@@ -110,10 +110,11 @@ __all__ = [
     "FlowcontrolApiserverV1Api",
     "InternalApiserverApi",
     "InternalApiserverV1alpha1Api",
+    "LifecycleApi",
+    "LifecycleV1alpha1Api",
     "LogsApi",
     "NetworkingApi",
     "NetworkingV1Api",
-    "NetworkingV1beta1Api",
     "NodeApi",
     "NodeV1Api",
     "OpenidApi",
@@ -128,11 +129,12 @@ __all__ = [
     "ResourceV1beta2Api",
     "SchedulingApi",
     "SchedulingV1Api",
-    "SchedulingV1alpha2Api",
+    "SchedulingV1alpha3Api",
+    "SchedulingV1beta1Api",
     "StorageApi",
     "StorageV1Api",
-    "StorageV1beta1Api",
     "StoragemigrationApi",
+    "StoragemigrationV1Api",
     "StoragemigrationV1beta1Api",
     "VersionApi",
 ]

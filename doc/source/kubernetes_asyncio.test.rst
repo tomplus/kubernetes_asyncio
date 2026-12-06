@@ -29,7 +29,6 @@ Submodules
    kubernetes_asyncio.test.test_batch_v1_api
    kubernetes_asyncio.test.test_certificates_api
    kubernetes_asyncio.test.test_certificates_v1_api
-   kubernetes_asyncio.test.test_certificates_v1alpha1_api
    kubernetes_asyncio.test.test_certificates_v1beta1_api
    kubernetes_asyncio.test.test_coordination_api
    kubernetes_asyncio.test.test_coordination_v1_api
@@ -46,10 +45,11 @@ Submodules
    kubernetes_asyncio.test.test_flowcontrol_apiserver_v1_api
    kubernetes_asyncio.test.test_internal_apiserver_api
    kubernetes_asyncio.test.test_internal_apiserver_v1alpha1_api
+   kubernetes_asyncio.test.test_lifecycle_api
+   kubernetes_asyncio.test.test_lifecycle_v1alpha1_api
    kubernetes_asyncio.test.test_logs_api
    kubernetes_asyncio.test.test_networking_api
    kubernetes_asyncio.test.test_networking_v1_api
-   kubernetes_asyncio.test.test_networking_v1beta1_api
    kubernetes_asyncio.test.test_node_api
    kubernetes_asyncio.test.test_node_v1_api
    kubernetes_asyncio.test.test_openid_api
@@ -64,12 +64,13 @@ Submodules
    kubernetes_asyncio.test.test_resource_v1beta2_api
    kubernetes_asyncio.test.test_scheduling_api
    kubernetes_asyncio.test.test_scheduling_v1_api
+   kubernetes_asyncio.test.test_scheduling_v1alpha3_api
+   kubernetes_asyncio.test.test_scheduling_v1beta1_api
    kubernetes_asyncio.test.test_storage_api
    kubernetes_asyncio.test.test_storage_v1_api
-   kubernetes_asyncio.test.test_storage_v1alpha1_api
-   kubernetes_asyncio.test.test_storage_v1beta1_api
    kubernetes_asyncio.test.test_storagemigration_api
-   kubernetes_asyncio.test.test_storagemigration_v1alpha1_api
+   kubernetes_asyncio.test.test_storagemigration_v1_api
+   kubernetes_asyncio.test.test_storagemigration_v1beta1_api
    kubernetes_asyncio.test.test_version_api
    kubernetes_asyncio.test.test_well_known_api
 
@@ -78,5 +79,5 @@ Module contents
 
 .. automodule:: kubernetes_asyncio.test
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

@@ -41,6 +41,7 @@ Submodules
    kubernetes_asyncio.client.models.v1_api_service_status
    kubernetes_asyncio.client.models.v1_api_versions
    kubernetes_asyncio.client.models.v1_app_armor_profile
+   kubernetes_asyncio.client.models.v1_apply_configuration
    kubernetes_asyncio.client.models.v1_attached_volume
    kubernetes_asyncio.client.models.v1_audit_annotation
    kubernetes_asyncio.client.models.v1_aws_elastic_block_store_volume_source
@@ -68,7 +69,10 @@ Submodules
    kubernetes_asyncio.client.models.v1_cluster_role_binding
    kubernetes_asyncio.client.models.v1_cluster_role_binding_list
    kubernetes_asyncio.client.models.v1_cluster_role_list
+   kubernetes_asyncio.client.models.v1_cluster_trust_bundle
+   kubernetes_asyncio.client.models.v1_cluster_trust_bundle_list
    kubernetes_asyncio.client.models.v1_cluster_trust_bundle_projection
+   kubernetes_asyncio.client.models.v1_cluster_trust_bundle_spec
    kubernetes_asyncio.client.models.v1_component_condition
    kubernetes_asyncio.client.models.v1_component_status
    kubernetes_asyncio.client.models.v1_component_status_list
@@ -109,6 +113,7 @@ Submodules
    kubernetes_asyncio.client.models.v1_csi_node_driver
    kubernetes_asyncio.client.models.v1_csi_node_list
    kubernetes_asyncio.client.models.v1_csi_node_spec
+   kubernetes_asyncio.client.models.v1_csi_node_status
    kubernetes_asyncio.client.models.v1_csi_persistent_volume_source
    kubernetes_asyncio.client.models.v1_csi_storage_capacity
    kubernetes_asyncio.client.models.v1_csi_storage_capacity_list
@@ -152,11 +157,17 @@ Submodules
    kubernetes_asyncio.client.models.v1_device_class_spec
    kubernetes_asyncio.client.models.v1_device_constraint
    kubernetes_asyncio.client.models.v1_device_counter_consumption
+   kubernetes_asyncio.client.models.v1_device_derived_attribute
    kubernetes_asyncio.client.models.v1_device_request
    kubernetes_asyncio.client.models.v1_device_request_allocation_result
    kubernetes_asyncio.client.models.v1_device_selector
    kubernetes_asyncio.client.models.v1_device_sub_request
    kubernetes_asyncio.client.models.v1_device_taint
+   kubernetes_asyncio.client.models.v1_device_taint_rule
+   kubernetes_asyncio.client.models.v1_device_taint_rule_list
+   kubernetes_asyncio.client.models.v1_device_taint_rule_spec
+   kubernetes_asyncio.client.models.v1_device_taint_rule_status
+   kubernetes_asyncio.client.models.v1_device_taint_selector
    kubernetes_asyncio.client.models.v1_device_toleration
    kubernetes_asyncio.client.models.v1_downward_api_projection
    kubernetes_asyncio.client.models.v1_downward_api_volume_file
@@ -178,6 +189,7 @@ Submodules
    kubernetes_asyncio.client.models.v1_ephemeral_volume_source
    kubernetes_asyncio.client.models.v1_event_source
    kubernetes_asyncio.client.models.v1_eviction
+   kubernetes_asyncio.client.models.v1_eviction_responder
    kubernetes_asyncio.client.models.v1_exact_device_request
    kubernetes_asyncio.client.models.v1_exec_action
    kubernetes_asyncio.client.models.v1_exempt_priority_level_configuration
@@ -202,8 +214,10 @@ Submodules
    kubernetes_asyncio.client.models.v1_git_repo_volume_source
    kubernetes_asyncio.client.models.v1_glusterfs_persistent_volume_source
    kubernetes_asyncio.client.models.v1_glusterfs_volume_source
+   kubernetes_asyncio.client.models.v1_group_resource
    kubernetes_asyncio.client.models.v1_group_subject
    kubernetes_asyncio.client.models.v1_group_version_for_discovery
+   kubernetes_asyncio.client.models.v1_group_version_kind
    kubernetes_asyncio.client.models.v1_grpc_action
    kubernetes_asyncio.client.models.v1_horizontal_pod_autoscaler
    kubernetes_asyncio.client.models.v1_horizontal_pod_autoscaler_list
@@ -217,6 +231,7 @@ Submodules
    kubernetes_asyncio.client.models.v1_http_ingress_path
    kubernetes_asyncio.client.models.v1_http_ingress_rule_value
    kubernetes_asyncio.client.models.v1_image_volume_source
+   kubernetes_asyncio.client.models.v1_image_volume_status
    kubernetes_asyncio.client.models.v1_ingress
    kubernetes_asyncio.client.models.v1_ingress_backend
    kubernetes_asyncio.client.models.v1_ingress_class
@@ -241,9 +256,11 @@ Submodules
    kubernetes_asyncio.client.models.v1_job
    kubernetes_asyncio.client.models.v1_job_condition
    kubernetes_asyncio.client.models.v1_job_list
+   kubernetes_asyncio.client.models.v1_job_scheduling_configuration
    kubernetes_asyncio.client.models.v1_job_spec
    kubernetes_asyncio.client.models.v1_job_status
    kubernetes_asyncio.client.models.v1_job_template_spec
+   kubernetes_asyncio.client.models.v1_json_patch
    kubernetes_asyncio.client.models.v1_json_schema_props
    kubernetes_asyncio.client.models.v1_key_to_path
    kubernetes_asyncio.client.models.v1_label_selector
@@ -271,9 +288,16 @@ Submodules
    kubernetes_asyncio.client.models.v1_match_condition
    kubernetes_asyncio.client.models.v1_match_resources
    kubernetes_asyncio.client.models.v1_modify_volume_status
+   kubernetes_asyncio.client.models.v1_mutating_admission_policy
+   kubernetes_asyncio.client.models.v1_mutating_admission_policy_binding
+   kubernetes_asyncio.client.models.v1_mutating_admission_policy_binding_list
+   kubernetes_asyncio.client.models.v1_mutating_admission_policy_binding_spec
+   kubernetes_asyncio.client.models.v1_mutating_admission_policy_list
+   kubernetes_asyncio.client.models.v1_mutating_admission_policy_spec
    kubernetes_asyncio.client.models.v1_mutating_webhook
    kubernetes_asyncio.client.models.v1_mutating_webhook_configuration
    kubernetes_asyncio.client.models.v1_mutating_webhook_configuration_list
+   kubernetes_asyncio.client.models.v1_mutation
    kubernetes_asyncio.client.models.v1_named_rule_with_operations
    kubernetes_asyncio.client.models.v1_namespace
    kubernetes_asyncio.client.models.v1_namespace_condition
@@ -292,12 +316,19 @@ Submodules
    kubernetes_asyncio.client.models.v1_node
    kubernetes_asyncio.client.models.v1_node_address
    kubernetes_asyncio.client.models.v1_node_affinity
+   kubernetes_asyncio.client.models.v1_node_allocatable_mapped_resources
+   kubernetes_asyncio.client.models.v1_node_allocatable_mapping
+   kubernetes_asyncio.client.models.v1_node_allocatable_overhead
+   kubernetes_asyncio.client.models.v1_node_allocatable_overhead_resources
+   kubernetes_asyncio.client.models.v1_node_allocatable_resource
+   kubernetes_asyncio.client.models.v1_node_allocatable_resource_claim_status
    kubernetes_asyncio.client.models.v1_node_condition
    kubernetes_asyncio.client.models.v1_node_config_source
    kubernetes_asyncio.client.models.v1_node_config_status
    kubernetes_asyncio.client.models.v1_node_daemon_endpoints
    kubernetes_asyncio.client.models.v1_node_features
    kubernetes_asyncio.client.models.v1_node_list
+   kubernetes_asyncio.client.models.v1_node_pod_preemption_policy
    kubernetes_asyncio.client.models.v1_node_runtime_handler
    kubernetes_asyncio.client.models.v1_node_runtime_handler_features
    kubernetes_asyncio.client.models.v1_node_selector
@@ -336,6 +367,10 @@ Submodules
    kubernetes_asyncio.client.models.v1_pod_affinity_term
    kubernetes_asyncio.client.models.v1_pod_anti_affinity
    kubernetes_asyncio.client.models.v1_pod_certificate_projection
+   kubernetes_asyncio.client.models.v1_pod_certificate_request
+   kubernetes_asyncio.client.models.v1_pod_certificate_request_list
+   kubernetes_asyncio.client.models.v1_pod_certificate_request_spec
+   kubernetes_asyncio.client.models.v1_pod_certificate_request_status
    kubernetes_asyncio.client.models.v1_pod_condition
    kubernetes_asyncio.client.models.v1_pod_disruption_budget
    kubernetes_asyncio.client.models.v1_pod_disruption_budget_list
@@ -355,12 +390,14 @@ Submodules
    kubernetes_asyncio.client.models.v1_pod_resource_claim
    kubernetes_asyncio.client.models.v1_pod_resource_claim_status
    kubernetes_asyncio.client.models.v1_pod_scheduling_gate
+   kubernetes_asyncio.client.models.v1_pod_scheduling_group
    kubernetes_asyncio.client.models.v1_pod_security_context
    kubernetes_asyncio.client.models.v1_pod_spec
    kubernetes_asyncio.client.models.v1_pod_status
    kubernetes_asyncio.client.models.v1_pod_template
    kubernetes_asyncio.client.models.v1_pod_template_list
    kubernetes_asyncio.client.models.v1_pod_template_spec
+   kubernetes_asyncio.client.models.v1_pod_volume_health
    kubernetes_asyncio.client.models.v1_policy_rule
    kubernetes_asyncio.client.models.v1_policy_rules_with_subjects
    kubernetes_asyncio.client.models.v1_port_status
@@ -465,6 +502,7 @@ Submodules
    kubernetes_asyncio.client.models.v1_service_spec
    kubernetes_asyncio.client.models.v1_service_status
    kubernetes_asyncio.client.models.v1_session_affinity_config
+   kubernetes_asyncio.client.models.v1_shard_info
    kubernetes_asyncio.client.models.v1_sleep_action
    kubernetes_asyncio.client.models.v1_stateful_set
    kubernetes_asyncio.client.models.v1_stateful_set_condition
@@ -479,8 +517,14 @@ Submodules
    kubernetes_asyncio.client.models.v1_status_details
    kubernetes_asyncio.client.models.v1_storage_class
    kubernetes_asyncio.client.models.v1_storage_class_list
+   kubernetes_asyncio.client.models.v1_storage_health
+   kubernetes_asyncio.client.models.v1_storage_health_condition
    kubernetes_asyncio.client.models.v1_storage_os_persistent_volume_source
    kubernetes_asyncio.client.models.v1_storage_os_volume_source
+   kubernetes_asyncio.client.models.v1_storage_version_migration
+   kubernetes_asyncio.client.models.v1_storage_version_migration_list
+   kubernetes_asyncio.client.models.v1_storage_version_migration_spec
+   kubernetes_asyncio.client.models.v1_storage_version_migration_status
    kubernetes_asyncio.client.models.v1_subject_access_review
    kubernetes_asyncio.client.models.v1_subject_access_review_spec
    kubernetes_asyncio.client.models.v1_subject_access_review_status
@@ -528,26 +572,36 @@ Submodules
    kubernetes_asyncio.client.models.v1_volume_attributes_class_list
    kubernetes_asyncio.client.models.v1_volume_device
    kubernetes_asyncio.client.models.v1_volume_error
+   kubernetes_asyncio.client.models.v1_volume_health_condition
+   kubernetes_asyncio.client.models.v1_volume_health_status
    kubernetes_asyncio.client.models.v1_volume_mount
    kubernetes_asyncio.client.models.v1_volume_mount_status
    kubernetes_asyncio.client.models.v1_volume_node_affinity
    kubernetes_asyncio.client.models.v1_volume_node_resources
    kubernetes_asyncio.client.models.v1_volume_projection
    kubernetes_asyncio.client.models.v1_volume_resource_requirements
+   kubernetes_asyncio.client.models.v1_volume_status
    kubernetes_asyncio.client.models.v1_vsphere_virtual_disk_volume_source
    kubernetes_asyncio.client.models.v1_watch_event
    kubernetes_asyncio.client.models.v1_webhook_conversion
    kubernetes_asyncio.client.models.v1_weighted_pod_affinity_term
    kubernetes_asyncio.client.models.v1_windows_security_context_options
    kubernetes_asyncio.client.models.v1alpha1_apply_configuration
-   kubernetes_asyncio.client.models.v1alpha1_cluster_trust_bundle
-   kubernetes_asyncio.client.models.v1alpha1_cluster_trust_bundle_list
-   kubernetes_asyncio.client.models.v1alpha1_cluster_trust_bundle_spec
-   kubernetes_asyncio.client.models.v1alpha1_group_version_resource
+   kubernetes_asyncio.client.models.v1alpha1_eviction
+   kubernetes_asyncio.client.models.v1alpha1_eviction_list
+   kubernetes_asyncio.client.models.v1alpha1_eviction_pod_reference
+   kubernetes_asyncio.client.models.v1alpha1_eviction_request
+   kubernetes_asyncio.client.models.v1alpha1_eviction_request_list
+   kubernetes_asyncio.client.models.v1alpha1_eviction_request_pod_reference
+   kubernetes_asyncio.client.models.v1alpha1_eviction_request_spec
+   kubernetes_asyncio.client.models.v1alpha1_eviction_request_status
+   kubernetes_asyncio.client.models.v1alpha1_eviction_request_target
+   kubernetes_asyncio.client.models.v1alpha1_eviction_spec
+   kubernetes_asyncio.client.models.v1alpha1_eviction_status
+   kubernetes_asyncio.client.models.v1alpha1_eviction_target
    kubernetes_asyncio.client.models.v1alpha1_json_patch
    kubernetes_asyncio.client.models.v1alpha1_match_condition
    kubernetes_asyncio.client.models.v1alpha1_match_resources
-   kubernetes_asyncio.client.models.v1alpha1_migration_condition
    kubernetes_asyncio.client.models.v1alpha1_mutating_admission_policy
    kubernetes_asyncio.client.models.v1alpha1_mutating_admission_policy_binding
    kubernetes_asyncio.client.models.v1alpha1_mutating_admission_policy_binding_list
@@ -558,32 +612,63 @@ Submodules
    kubernetes_asyncio.client.models.v1alpha1_named_rule_with_operations
    kubernetes_asyncio.client.models.v1alpha1_param_kind
    kubernetes_asyncio.client.models.v1alpha1_param_ref
-   kubernetes_asyncio.client.models.v1alpha1_pod_certificate_request
-   kubernetes_asyncio.client.models.v1alpha1_pod_certificate_request_list
-   kubernetes_asyncio.client.models.v1alpha1_pod_certificate_request_spec
-   kubernetes_asyncio.client.models.v1alpha1_pod_certificate_request_status
+   kubernetes_asyncio.client.models.v1alpha1_requester
+   kubernetes_asyncio.client.models.v1alpha1_responder_status
    kubernetes_asyncio.client.models.v1alpha1_server_storage_version
    kubernetes_asyncio.client.models.v1alpha1_storage_version
    kubernetes_asyncio.client.models.v1alpha1_storage_version_condition
    kubernetes_asyncio.client.models.v1alpha1_storage_version_list
-   kubernetes_asyncio.client.models.v1alpha1_storage_version_migration
-   kubernetes_asyncio.client.models.v1alpha1_storage_version_migration_list
-   kubernetes_asyncio.client.models.v1alpha1_storage_version_migration_spec
-   kubernetes_asyncio.client.models.v1alpha1_storage_version_migration_status
    kubernetes_asyncio.client.models.v1alpha1_storage_version_status
+   kubernetes_asyncio.client.models.v1alpha1_target_responder
    kubernetes_asyncio.client.models.v1alpha1_variable
-   kubernetes_asyncio.client.models.v1alpha1_volume_attributes_class
-   kubernetes_asyncio.client.models.v1alpha1_volume_attributes_class_list
    kubernetes_asyncio.client.models.v1alpha2_lease_candidate
    kubernetes_asyncio.client.models.v1alpha2_lease_candidate_list
    kubernetes_asyncio.client.models.v1alpha2_lease_candidate_spec
-   kubernetes_asyncio.client.models.v1alpha3_cel_device_selector
-   kubernetes_asyncio.client.models.v1alpha3_device_selector
+   kubernetes_asyncio.client.models.v1alpha3_composite_disruption_mode
+   kubernetes_asyncio.client.models.v1alpha3_composite_gang_scheduling_policy
+   kubernetes_asyncio.client.models.v1alpha3_composite_pod_group
+   kubernetes_asyncio.client.models.v1alpha3_composite_pod_group_list
+   kubernetes_asyncio.client.models.v1alpha3_composite_pod_group_scheduling_constraints
+   kubernetes_asyncio.client.models.v1alpha3_composite_pod_group_scheduling_policy
+   kubernetes_asyncio.client.models.v1alpha3_composite_pod_group_spec
+   kubernetes_asyncio.client.models.v1alpha3_composite_pod_group_status
+   kubernetes_asyncio.client.models.v1alpha3_composite_pod_group_template
    kubernetes_asyncio.client.models.v1alpha3_device_taint
    kubernetes_asyncio.client.models.v1alpha3_device_taint_rule
    kubernetes_asyncio.client.models.v1alpha3_device_taint_rule_list
    kubernetes_asyncio.client.models.v1alpha3_device_taint_rule_spec
+   kubernetes_asyncio.client.models.v1alpha3_device_taint_rule_status
    kubernetes_asyncio.client.models.v1alpha3_device_taint_selector
+   kubernetes_asyncio.client.models.v1alpha3_disruption_mode
+   kubernetes_asyncio.client.models.v1alpha3_gang_scheduling_policy
+   kubernetes_asyncio.client.models.v1alpha3_partition_type_status
+   kubernetes_asyncio.client.models.v1alpha3_pod_group
+   kubernetes_asyncio.client.models.v1alpha3_pod_group_list
+   kubernetes_asyncio.client.models.v1alpha3_pod_group_resource_claim
+   kubernetes_asyncio.client.models.v1alpha3_pod_group_resource_claim_status
+   kubernetes_asyncio.client.models.v1alpha3_pod_group_scheduling_constraints
+   kubernetes_asyncio.client.models.v1alpha3_pod_group_scheduling_policy
+   kubernetes_asyncio.client.models.v1alpha3_pod_group_spec
+   kubernetes_asyncio.client.models.v1alpha3_pod_group_status
+   kubernetes_asyncio.client.models.v1alpha3_pod_group_template
+   kubernetes_asyncio.client.models.v1alpha3_pool_status
+   kubernetes_asyncio.client.models.v1alpha3_resource_pool_status_request
+   kubernetes_asyncio.client.models.v1alpha3_resource_pool_status_request_list
+   kubernetes_asyncio.client.models.v1alpha3_resource_pool_status_request_spec
+   kubernetes_asyncio.client.models.v1alpha3_resource_pool_status_request_status
+   kubernetes_asyncio.client.models.v1alpha3_shareable_capacity_status
+   kubernetes_asyncio.client.models.v1alpha3_shareable_summary_status
+   kubernetes_asyncio.client.models.v1alpha3_topology_constraint
+   kubernetes_asyncio.client.models.v1alpha3_typed_local_object_reference
+   kubernetes_asyncio.client.models.v1alpha3_workload
+   kubernetes_asyncio.client.models.v1alpha3_workload_list
+   kubernetes_asyncio.client.models.v1alpha3_workload_pod_group_disruption_mode
+   kubernetes_asyncio.client.models.v1alpha3_workload_pod_group_gang_scheduling_policy
+   kubernetes_asyncio.client.models.v1alpha3_workload_pod_group_resource_claim
+   kubernetes_asyncio.client.models.v1alpha3_workload_pod_group_scheduling_constraints
+   kubernetes_asyncio.client.models.v1alpha3_workload_pod_group_scheduling_policy
+   kubernetes_asyncio.client.models.v1alpha3_workload_reference
+   kubernetes_asyncio.client.models.v1alpha3_workload_spec
    kubernetes_asyncio.client.models.v1beta1_allocated_device_status
    kubernetes_asyncio.client.models.v1beta1_allocation_result
    kubernetes_asyncio.client.models.v1beta1_apply_configuration
@@ -595,6 +680,11 @@ Submodules
    kubernetes_asyncio.client.models.v1beta1_cluster_trust_bundle
    kubernetes_asyncio.client.models.v1beta1_cluster_trust_bundle_list
    kubernetes_asyncio.client.models.v1beta1_cluster_trust_bundle_spec
+   kubernetes_asyncio.client.models.v1beta1_composite_disruption_mode
+   kubernetes_asyncio.client.models.v1beta1_composite_gang_scheduling_policy
+   kubernetes_asyncio.client.models.v1beta1_composite_pod_group_scheduling_constraints
+   kubernetes_asyncio.client.models.v1beta1_composite_pod_group_scheduling_policy
+   kubernetes_asyncio.client.models.v1beta1_composite_pod_group_template
    kubernetes_asyncio.client.models.v1beta1_counter
    kubernetes_asyncio.client.models.v1beta1_counter_set
    kubernetes_asyncio.client.models.v1beta1_device
@@ -610,15 +700,15 @@ Submodules
    kubernetes_asyncio.client.models.v1beta1_device_class_spec
    kubernetes_asyncio.client.models.v1beta1_device_constraint
    kubernetes_asyncio.client.models.v1beta1_device_counter_consumption
+   kubernetes_asyncio.client.models.v1beta1_device_derived_attribute
    kubernetes_asyncio.client.models.v1beta1_device_request
    kubernetes_asyncio.client.models.v1beta1_device_request_allocation_result
    kubernetes_asyncio.client.models.v1beta1_device_selector
    kubernetes_asyncio.client.models.v1beta1_device_sub_request
    kubernetes_asyncio.client.models.v1beta1_device_taint
    kubernetes_asyncio.client.models.v1beta1_device_toleration
-   kubernetes_asyncio.client.models.v1beta1_ip_address
-   kubernetes_asyncio.client.models.v1beta1_ip_address_list
-   kubernetes_asyncio.client.models.v1beta1_ip_address_spec
+   kubernetes_asyncio.client.models.v1beta1_disruption_mode
+   kubernetes_asyncio.client.models.v1beta1_gang_scheduling_policy
    kubernetes_asyncio.client.models.v1beta1_json_patch
    kubernetes_asyncio.client.models.v1beta1_lease_candidate
    kubernetes_asyncio.client.models.v1beta1_lease_candidate_list
@@ -634,10 +724,25 @@ Submodules
    kubernetes_asyncio.client.models.v1beta1_mutation
    kubernetes_asyncio.client.models.v1beta1_named_rule_with_operations
    kubernetes_asyncio.client.models.v1beta1_network_device_data
+   kubernetes_asyncio.client.models.v1beta1_node_allocatable_mapping
+   kubernetes_asyncio.client.models.v1beta1_node_allocatable_overhead
+   kubernetes_asyncio.client.models.v1beta1_node_allocatable_resource
    kubernetes_asyncio.client.models.v1beta1_opaque_device_configuration
    kubernetes_asyncio.client.models.v1beta1_param_kind
    kubernetes_asyncio.client.models.v1beta1_param_ref
-   kubernetes_asyncio.client.models.v1beta1_parent_reference
+   kubernetes_asyncio.client.models.v1beta1_pod_certificate_request
+   kubernetes_asyncio.client.models.v1beta1_pod_certificate_request_list
+   kubernetes_asyncio.client.models.v1beta1_pod_certificate_request_spec
+   kubernetes_asyncio.client.models.v1beta1_pod_certificate_request_status
+   kubernetes_asyncio.client.models.v1beta1_pod_group
+   kubernetes_asyncio.client.models.v1beta1_pod_group_list
+   kubernetes_asyncio.client.models.v1beta1_pod_group_resource_claim
+   kubernetes_asyncio.client.models.v1beta1_pod_group_resource_claim_status
+   kubernetes_asyncio.client.models.v1beta1_pod_group_scheduling_constraints
+   kubernetes_asyncio.client.models.v1beta1_pod_group_scheduling_policy
+   kubernetes_asyncio.client.models.v1beta1_pod_group_spec
+   kubernetes_asyncio.client.models.v1beta1_pod_group_status
+   kubernetes_asyncio.client.models.v1beta1_pod_group_template
    kubernetes_asyncio.client.models.v1beta1_resource_claim
    kubernetes_asyncio.client.models.v1beta1_resource_claim_consumer_reference
    kubernetes_asyncio.client.models.v1beta1_resource_claim_list
@@ -650,13 +755,17 @@ Submodules
    kubernetes_asyncio.client.models.v1beta1_resource_slice
    kubernetes_asyncio.client.models.v1beta1_resource_slice_list
    kubernetes_asyncio.client.models.v1beta1_resource_slice_spec
-   kubernetes_asyncio.client.models.v1beta1_service_cidr
-   kubernetes_asyncio.client.models.v1beta1_service_cidr_list
-   kubernetes_asyncio.client.models.v1beta1_service_cidr_spec
-   kubernetes_asyncio.client.models.v1beta1_service_cidr_status
+   kubernetes_asyncio.client.models.v1beta1_storage_version_migration
+   kubernetes_asyncio.client.models.v1beta1_storage_version_migration_list
+   kubernetes_asyncio.client.models.v1beta1_storage_version_migration_spec
+   kubernetes_asyncio.client.models.v1beta1_storage_version_migration_status
+   kubernetes_asyncio.client.models.v1beta1_topology_constraint
+   kubernetes_asyncio.client.models.v1beta1_typed_local_object_reference
    kubernetes_asyncio.client.models.v1beta1_variable
-   kubernetes_asyncio.client.models.v1beta1_volume_attributes_class
-   kubernetes_asyncio.client.models.v1beta1_volume_attributes_class_list
+   kubernetes_asyncio.client.models.v1beta1_workload
+   kubernetes_asyncio.client.models.v1beta1_workload_list
+   kubernetes_asyncio.client.models.v1beta1_workload_reference
+   kubernetes_asyncio.client.models.v1beta1_workload_spec
    kubernetes_asyncio.client.models.v1beta2_allocated_device_status
    kubernetes_asyncio.client.models.v1beta2_allocation_result
    kubernetes_asyncio.client.models.v1beta2_capacity_request_policy
@@ -678,14 +787,23 @@ Submodules
    kubernetes_asyncio.client.models.v1beta2_device_class_spec
    kubernetes_asyncio.client.models.v1beta2_device_constraint
    kubernetes_asyncio.client.models.v1beta2_device_counter_consumption
+   kubernetes_asyncio.client.models.v1beta2_device_derived_attribute
    kubernetes_asyncio.client.models.v1beta2_device_request
    kubernetes_asyncio.client.models.v1beta2_device_request_allocation_result
    kubernetes_asyncio.client.models.v1beta2_device_selector
    kubernetes_asyncio.client.models.v1beta2_device_sub_request
    kubernetes_asyncio.client.models.v1beta2_device_taint
+   kubernetes_asyncio.client.models.v1beta2_device_taint_rule
+   kubernetes_asyncio.client.models.v1beta2_device_taint_rule_list
+   kubernetes_asyncio.client.models.v1beta2_device_taint_rule_spec
+   kubernetes_asyncio.client.models.v1beta2_device_taint_rule_status
+   kubernetes_asyncio.client.models.v1beta2_device_taint_selector
    kubernetes_asyncio.client.models.v1beta2_device_toleration
    kubernetes_asyncio.client.models.v1beta2_exact_device_request
    kubernetes_asyncio.client.models.v1beta2_network_device_data
+   kubernetes_asyncio.client.models.v1beta2_node_allocatable_mapping
+   kubernetes_asyncio.client.models.v1beta2_node_allocatable_overhead
+   kubernetes_asyncio.client.models.v1beta2_node_allocatable_resource
    kubernetes_asyncio.client.models.v1beta2_opaque_device_configuration
    kubernetes_asyncio.client.models.v1beta2_resource_claim
    kubernetes_asyncio.client.models.v1beta2_resource_claim_consumer_reference
@@ -699,6 +817,11 @@ Submodules
    kubernetes_asyncio.client.models.v1beta2_resource_slice
    kubernetes_asyncio.client.models.v1beta2_resource_slice_list
    kubernetes_asyncio.client.models.v1beta2_resource_slice_spec
+   kubernetes_asyncio.client.models.v2_api_group_discovery
+   kubernetes_asyncio.client.models.v2_api_group_discovery_list
+   kubernetes_asyncio.client.models.v2_api_resource_discovery
+   kubernetes_asyncio.client.models.v2_api_subresource_discovery
+   kubernetes_asyncio.client.models.v2_api_version_discovery
    kubernetes_asyncio.client.models.v2_container_resource_metric_source
    kubernetes_asyncio.client.models.v2_container_resource_metric_status
    kubernetes_asyncio.client.models.v2_cross_version_object_reference
@@ -723,6 +846,11 @@ Submodules
    kubernetes_asyncio.client.models.v2_pods_metric_status
    kubernetes_asyncio.client.models.v2_resource_metric_source
    kubernetes_asyncio.client.models.v2_resource_metric_status
+   kubernetes_asyncio.client.models.v2beta1_api_group_discovery
+   kubernetes_asyncio.client.models.v2beta1_api_group_discovery_list
+   kubernetes_asyncio.client.models.v2beta1_api_resource_discovery
+   kubernetes_asyncio.client.models.v2beta1_api_subresource_discovery
+   kubernetes_asyncio.client.models.v2beta1_api_version_discovery
    kubernetes_asyncio.client.models.version_info
 
 Module contents
@@ -730,5 +858,5 @@ Module contents
 
 .. automodule:: kubernetes_asyncio.client.models
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

@@ -46,6 +46,8 @@ Submodules
    kubernetes_asyncio.client.api.flowcontrol_apiserver_v1_api
    kubernetes_asyncio.client.api.internal_apiserver_api
    kubernetes_asyncio.client.api.internal_apiserver_v1alpha1_api
+   kubernetes_asyncio.client.api.lifecycle_api
+   kubernetes_asyncio.client.api.lifecycle_v1alpha1_api
    kubernetes_asyncio.client.api.logs_api
    kubernetes_asyncio.client.api.networking_api
    kubernetes_asyncio.client.api.networking_v1_api
@@ -64,12 +66,18 @@ Submodules
    kubernetes_asyncio.client.api.resource_v1beta2_api
    kubernetes_asyncio.client.api.scheduling_api
    kubernetes_asyncio.client.api.scheduling_v1_api
+   kubernetes_asyncio.client.api.scheduling_v1alpha1_api
+   kubernetes_asyncio.client.api.scheduling_v1alpha2_api
+   kubernetes_asyncio.client.api.scheduling_v1alpha3_api
+   kubernetes_asyncio.client.api.scheduling_v1beta1_api
    kubernetes_asyncio.client.api.storage_api
    kubernetes_asyncio.client.api.storage_v1_api
    kubernetes_asyncio.client.api.storage_v1alpha1_api
    kubernetes_asyncio.client.api.storage_v1beta1_api
    kubernetes_asyncio.client.api.storagemigration_api
+   kubernetes_asyncio.client.api.storagemigration_v1_api
    kubernetes_asyncio.client.api.storagemigration_v1alpha1_api
+   kubernetes_asyncio.client.api.storagemigration_v1beta1_api
    kubernetes_asyncio.client.api.version_api
    kubernetes_asyncio.client.api.well_known_api
 
@@ -78,5 +86,5 @@ Module contents
 
 .. automodule:: kubernetes_asyncio.client.api
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

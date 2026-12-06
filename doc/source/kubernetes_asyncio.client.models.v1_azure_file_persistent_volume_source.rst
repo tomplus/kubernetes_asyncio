@@ -3,5 +3,5 @@ kubernetes\_asyncio.client.models.v1\_azure\_file\_persistent\_volume\_source mo
 
 .. automodule:: kubernetes_asyncio.client.models.v1_azure_file_persistent_volume_source
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

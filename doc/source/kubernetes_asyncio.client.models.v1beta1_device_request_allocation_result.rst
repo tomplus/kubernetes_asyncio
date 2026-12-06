@@ -3,5 +3,5 @@ kubernetes\_asyncio.client.models.v1beta1\_device\_request\_allocation\_result m
 
 .. automodule:: kubernetes_asyncio.client.models.v1beta1_device_request_allocation_result
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

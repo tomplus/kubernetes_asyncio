@@ -26,5 +26,5 @@ Module contents
 
 .. automodule:: kubernetes_asyncio.config
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

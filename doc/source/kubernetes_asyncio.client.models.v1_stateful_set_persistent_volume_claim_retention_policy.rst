@@ -3,5 +3,5 @@ kubernetes\_asyncio.client.models.v1\_stateful\_set\_persistent\_volume\_claim\_
 
 .. automodule:: kubernetes_asyncio.client.models.v1_stateful_set_persistent_volume_claim_retention_policy
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

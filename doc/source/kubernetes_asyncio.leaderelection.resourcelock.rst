@@ -16,5 +16,5 @@ Module contents
 
 .. automodule:: kubernetes_asyncio.leaderelection.resourcelock
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:

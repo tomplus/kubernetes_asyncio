@@ -3,5 +3,5 @@ kubernetes\_asyncio.client.models.v1\_gce\_persistent\_disk\_volume\_source modu
 
 .. automodule:: kubernetes_asyncio.client.models.v1_gce_persistent_disk_volume_source
    :members:
-   :undoc-members:
    :show-inheritance:
+   :undoc-members:
