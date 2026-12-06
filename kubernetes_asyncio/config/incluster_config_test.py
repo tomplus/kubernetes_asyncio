@@ -241,7 +241,3 @@ class InClusterConfigTest(unittest.IsolatedAsyncioTestCase):
                 environ=_TEST_ENVIRON,
             )
         self.assertEqual(expected, actual)
-
-
-if __name__ == "__main__":
-    unittest.main()
