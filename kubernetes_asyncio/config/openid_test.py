@@ -1,6 +1,6 @@
 import asyncio
 import json
-from collections.abc import Generator
+from collections.abc import Awaitable, Callable, Generator
 from contextlib import contextmanager
 from unittest import IsolatedAsyncioTestCase
 from unittest.mock import patch
@@ -17,14 +17,18 @@ from kubernetes_asyncio.config.config_exception import ConfigException
 from kubernetes_asyncio.config.openid import OpenIDRequestor
 
 
-def make_responder(response):
-    async def responder(request):
+def make_responder(
+    response: web.Response,
+) -> Callable[[web.Request], Awaitable[web.StreamResponse]]:
+    async def responder(request: web.Request):
         return response
 
     return responder
 
 
-def respond_json(data):
+def respond_json(
+    data: dict[str, str],
+) -> Callable[[web.Request], Awaitable[web.StreamResponse]]:
     return make_responder(
         web.Response(
             text=json.dumps(data),
