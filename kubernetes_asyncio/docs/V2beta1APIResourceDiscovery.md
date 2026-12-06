@@ -6,7 +6,7 @@ APIResourceDiscovery provides information about an API resource for discovery.
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **resource** | **str** | resource is the plural name of the resource. | 
-**response_kind** | [**IoK8sApimachineryPkgApisMetaV1GroupVersionKind**](IoK8sApimachineryPkgApisMetaV1GroupVersionKind.md) |  | [optional] 
+**response_kind** | [**V1GroupVersionKind**](V1GroupVersionKind.md) |  | [optional] 
 **scope** | **str** | scope indicates the scope of a resource, either Cluster or Namespaced | 
 **singular_resource** | **str** | singularResource is the singular name of the resource. | 
 **verbs** | **list[str]** | verbs is a list of supported API operation types | 
